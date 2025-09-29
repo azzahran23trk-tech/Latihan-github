@@ -3,3 +3,6 @@ Thapan belajar github
 2. belajar thony
 3.belajar branch
 4. belajar merge
+5. bhelajar config
+6. belajar pull
+7. belajar push
